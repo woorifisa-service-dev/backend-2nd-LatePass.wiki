@@ -1,0 +1,6 @@
+# 멤버
+
+|                                        Backend                                         |                                        Backend                                         |              Frontend               |              Frontend               |
+|:--------------------------------------------------------------------------------------:|:--------------------------------------------------------------------------------------:|:----------------------------------:| :----------------------------------:| 
+| <img src="https://avatars.githubusercontent.com/u/81614820?v=4" width=200px alt="태식"/> | <img src="https://avatars.githubusercontent.com/u/83820185?v=4" width=200px alt="준용"/> | <img src="https://avatars.githubusercontent.com/u/72537762?v=4" width=200px alt="지윤"/> | <img src="https://avatars.githubusercontent.com/u/131724311?v=4" width=200px alt="준희"/> |
+|                            [공태식](https://github.com/xotlr333)                            |                            [문준용](https://github.com/devFancy)                            |               [박지윤](https://github.com/Jiyun-Parkk)               |               [이준희](https://github.com/juneheel)  
