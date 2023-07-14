@@ -48,3 +48,9 @@ chore: (그 외 자잘한 수정)
 
 ## 수정 내용
 ```
+
+## PR
+
+> `feature`, `refactor`, `fix` -> `main`
+
+* Merge 방식은 squash and merge 방식으로 진행했다.
